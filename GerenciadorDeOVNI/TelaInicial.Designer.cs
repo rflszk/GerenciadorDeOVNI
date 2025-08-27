@@ -112,7 +112,7 @@
             // 
             // pibIcon
             // 
-            this.pibIcon.Image = global::GerenciadorDeOVNI.Properties.Resources.abduction;
+            this.pibIcon.Image = global::GerenciadorDeOVNI.Properties.Resources.ovniab;
             this.pibIcon.Location = new System.Drawing.Point(17, 19);
             this.pibIcon.Name = "pibIcon";
             this.pibIcon.Size = new System.Drawing.Size(92, 81);

@@ -34,7 +34,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = global::GerenciadorDeOVNI.Properties.Resources._1556227241167;
+            this.BackgroundImage = global::GerenciadorDeOVNI.Properties.Resources.abduzionnn;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(724, 468);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;

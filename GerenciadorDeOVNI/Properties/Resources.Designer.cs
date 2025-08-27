@@ -63,9 +63,9 @@ namespace GerenciadorDeOVNI.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap _1556227241167 {
+        internal static System.Drawing.Bitmap abduzionnn {
             get {
-                object obj = ResourceManager.GetObject("1556227241167", resourceCulture);
+                object obj = ResourceManager.GetObject("abduzionnn", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -73,9 +73,19 @@ namespace GerenciadorDeOVNI.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap abduction {
+        internal static System.Drawing.Bitmap ovniab {
             get {
-                object obj = ResourceManager.GetObject("abduction", resourceCulture);
+                object obj = ResourceManager.GetObject("ovniab", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap terra {
+            get {
+                object obj = ResourceManager.GetObject("terra", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
