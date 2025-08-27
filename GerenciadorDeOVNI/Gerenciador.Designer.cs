@@ -231,9 +231,10 @@
             // PibTerra
             // 
             this.PibTerra.BackColor = System.Drawing.Color.Transparent;
-            this.PibTerra.Location = new System.Drawing.Point(531, 278);
+            this.PibTerra.Location = new System.Drawing.Point(527, 255);
             this.PibTerra.Name = "PibTerra";
             this.PibTerra.Size = new System.Drawing.Size(122, 84);
+            this.PibTerra.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.PibTerra.TabIndex = 5;
             this.PibTerra.TabStop = false;
             // 
